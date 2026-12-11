@@ -38,6 +38,7 @@ A complete `config.json`:
 | `TRADINGAGENTS_MODEL_API_KEY`                                                                     | that server's key                                                                  |
 | `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, `DEEPSEEK_API_KEY`, `OPENROUTER_API_KEY` | a provider's key (see [models](models.md))                                         |
 | `TAURIC_API_KEY`                                                                                  | the Tauric API key                                                                 |
+| `TAURIC_MCP_URL`                                                                                  | Tauric's MCP server, when not `https://mcp.tauric.ai/mcp`; used with a Tauric key  |
 | `TRADINGAGENTS_SYNC`                                                                              | `on` or `off`, over the setting in `config.json`                                   |
 | `TRADINGAGENTS_HOME`                                                                              | one directory for configuration and data                                           |
 | `TRADINGAGENTS_NO_UPDATE_CHECK`                                                                   | any non-empty value turns off the check for a newer release                        |
