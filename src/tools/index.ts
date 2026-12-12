@@ -20,6 +20,7 @@ export { type CallOutcome, ToolRegistry } from "./registry.js";
 export { betaTool, returnsRiskTool } from "./risk.js";
 export { screenTool } from "./screen.js";
 export { statementsTool } from "./statements.js";
+export { tauricMcpTool } from "./tauric-mcp.js";
 export { tauricViewTool } from "./tauric-view.js";
 export { technicalsTool } from "./technicals.js";
 export {

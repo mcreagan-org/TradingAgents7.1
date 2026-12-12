@@ -26,13 +26,14 @@ import { CAPABILITY_LABELS, type KeyFix, type Providers, route } from "../data/r
 import { ROUTES } from "../data/routes.js";
 import { TauricApplications } from "../data/tauric/applications.js";
 import { TauricClient } from "../data/tauric/client.js";
+import { TauricMcpClient } from "../data/tauric/mcp.js";
 import { tauricProvider } from "../data/tauric/provider.js";
 import { yahooProvider } from "../data/yahoo/provider.js";
 import { ChatGPTAuth } from "../models/chatgpt-auth.js";
 import { type ProviderDeps, providerOf } from "../models/providers.js";
 import { computeTools, dataTools } from "../tools/catalog.js";
 import type { EvidenceStore } from "../tools/evidence-store.js";
-import { evidenceTool, ToolRegistry } from "../tools/index.js";
+import { evidenceTool, ToolRegistry, tauricMcpTool } from "../tools/index.js";
 import { Engine, type RestoredState } from "./engine.js";
 import { Memory } from "./memory.js";
 import type { ClosesSource } from "./settlement.js";
@@ -43,6 +44,8 @@ type EngineSettings = {
   /** What a question and its agents may use; the defaults (step guards only) unless given. */
   limits?: Limits;
   tauricKey?: string;
+  /** Tauric's MCP endpoint when not the default. */
+  tauricMcpUrl?: string;
   version: string;
   /** The clock turns are dated by (tests fix it). */
   today?: Date;
@@ -180,7 +183,20 @@ export function createEngine(settings: EngineSettings): Engine {
   const offered = dataTools(data, clock);
   // Every tool is offered; one whose data no source here serves says so when called, and the
   // session shows the sign-up nudge then (once).
-  const tools = offered.map(([, tool]) => tool);
+  // Tauric's MCP server adds its own tool with a Tauric key, never in replayed data (no providers given).
+  const mcp =
+    settings.tauricKey && !settings.providers
+      ? [
+          tauricMcpTool(
+            new TauricMcpClient({
+              apiKey: settings.tauricKey,
+              ...(settings.tauricMcpUrl ? { url: settings.tauricMcpUrl } : {}),
+              ...(settings.fetch ? { fetch: settings.fetch } : {}),
+            }),
+          ),
+        ]
+      : [];
+  const tools = [...offered.map(([, tool]) => tool), ...mcp];
   const capabilityOf = new Map(offered.map(([capability, tool]) => [tool.name, capability]));
   const hasMarketData = served.has("priceHistory");
   const missing = [...new Set(offered.map(([capability]) => capability))].filter((c) => !served.has(c));
