@@ -1,6 +1,6 @@
 ---
 name: macro-outlook
-description: The state of the US economy and the markets' macro picture: growth, labor, inflation, policy rates and expectations, the yield curve, credit and volatility. Use it when the user asks about the economy, the Fed, rates or inflation, or for a macro backdrop.
+description: "The state of the US economy and the markets' macro picture: growth, labor, inflation, policy rates and expectations, the yield curve, credit and volatility. Use it when the user asks about the economy, the Fed, rates or inflation, or for a macro backdrop."
 metadata:
   group: Markets
 ---

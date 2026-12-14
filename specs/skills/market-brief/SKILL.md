@@ -1,6 +1,6 @@
 ---
 name: market-brief
-description: What moved markets in the latest session and why: indices, sectors, the biggest movers, rates, commodities and crypto, with the news behind the moves. Use it when the user asks how the market did today, what moved, or for a daily brief.
+description: "What moved markets in the latest session and why: indices, sectors, the biggest movers, rates, commodities and crypto, with the news behind the moves. Use it when the user asks how the market did today, what moved, or for a daily brief."
 metadata:
   group: Markets
 ---

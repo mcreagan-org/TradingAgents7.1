@@ -1,6 +1,6 @@
 ---
 name: full-analysis
-description: A full research analysis of one company: its business and results, valuation, how its stock has traded, the macro backdrop, the risks and the range of outcomes, weighed into a view. Use it when the user asks for an analysis of a company, or for a view, a rating or a recommendation on one.
+description: "A full research analysis of one company: its business and results, valuation, how its stock has traded, the macro backdrop, the risks and the range of outcomes, weighed into a view. Use it when the user asks for an analysis of a company, or for a view, a rating or a recommendation on one."
 metadata:
   group: Companies
 ---
