@@ -1,6 +1,6 @@
 ---
 name: earnings-review
-description: What a company's latest filed quarter showed: results against the year before, margins and cash flow, and what management said drove them. Use it when the user asks how a company's latest quarter or results went.
+description: "What a company's latest filed quarter showed: results against the year before, margins and cash flow, and what management said drove them. Use it when the user asks how a company's latest quarter or results went."
 metadata:
   group: Companies
 ---

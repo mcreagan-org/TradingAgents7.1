@@ -1,6 +1,6 @@
 ---
 name: company-snapshot
-description: A quick picture of one stock: what the company is, its price and recent move, valuation, the analysts' view, the next earnings date and the latest news. Use it when the user asks for an overview of a company, how a stock is doing, or what to know about it at a glance.
+description: "A quick picture of one stock: what the company is, its price and recent move, valuation, the analysts' view, the next earnings date and the latest news. Use it when the user asks for an overview of a company, how a stock is doing, or what to know about it at a glance."
 metadata:
   group: Companies
 ---

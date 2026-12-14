@@ -1,6 +1,6 @@
 ---
 name: thesis-review
-description: A structured challenge to a view before it is acted on: a devil's advocate case against it, a pre-mortem, a check of how the view differs from consensus, and the risks that would break it. Use it when the user asks to stress-test a thesis, for the case against, or what would prove a view wrong.
+description: "A structured challenge to a view before it is acted on: a devil's advocate case against it, a pre-mortem, a check of how the view differs from consensus, and the risks that would break it. Use it when the user asks to stress-test a thesis, for the case against, or what would prove a view wrong."
 metadata:
   group: Risk
 ---

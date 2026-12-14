@@ -1,6 +1,6 @@
 ---
 name: portfolio-review
-description: How a set of holdings behaves together: weights and concentration, correlation, combined volatility, drawdown and tail risk, each holding's share of the risk, and beta against a benchmark, with alternative weightings when asked. Use it when the user asks how risky or diversified a portfolio is, what drives its risk, how its holdings work together, or how other weights would compare.
+description: "How a set of holdings behaves together: weights and concentration, correlation, combined volatility, drawdown and tail risk, each holding's share of the risk, and beta against a benchmark, with alternative weightings when asked. Use it when the user asks how risky or diversified a portfolio is, what drives its risk, how its holdings work together, or how other weights would compare."
 metadata:
   group: Risk
 ---
